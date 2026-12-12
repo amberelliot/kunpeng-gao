@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kunpeng Gao · 高昆鹏</title>
+  <meta name="description" content="Kunpeng Gao (高昆鹏) — undergraduate researcher at Beijing Institute of Technology, interested in Robot-Use Agents (RUA) and agent recursive self-improvement (RSI)." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='10' fill='%239b3b2a'/><text x='32' y='45' font-size='38' text-anchor='middle' fill='%23f6efe3' font-family='serif'>鹏</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Serif+SC:wght@400;500;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+      var l = localStorage.getItem('lang');
+      if (l) { document.documentElement.setAttribute('data-lang', l); document.documentElement.lang = l === 'zh' ? 'zh-CN' : 'en'; }
+    })();
+  </script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a href="#top" class="nav__mark">K<span>·</span>G</a>
+    <nav class="nav__links">
+      <a href="#research"><span class="en">Research</span><span class="zh">科研</span></a>
+      <a href="#publications"><span class="en">Papers</span><span class="zh">论文</span></a>
+      <a href="#journey"><span class="en">Journey</span><span class="zh">履历</span></a>
+      <a href="#life"><span class="en">Life</span><span class="zh">生活</span></a>
+      <a href="#contact"><span class="en">Contact</span><span class="zh">联系</span></a>
+    </nav>
+    <div class="nav__tools">
+      <button id="langToggle" class="pill" aria-label="Switch language"><span class="en">中</span><span class="zh">EN</span></button>
+      <button id="themeToggle" class="pill" aria-label="Toggle dark mode">☾</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__text reveal">
+        <h1 class="hero__name">
+          <span class="en">Kunpeng <em>Gao</em></span>
+          <span class="zh">高<em>昆鹏</em></span>
+        </h1>
+        <p class="hero__alt"><span class="en">高昆鹏</span><span class="zh">Kunpeng Gao</span></p>
+
+        <p class="hero__lede">
+          <span class="en">I am a senior undergraduate at <strong>Beijing Institute of Technology</strong> (rank 1/21), and an incoming M.S. student in Big Data Technology at BIT's School of Computer Science (2027). I am interested in <em>Robot-Use Agents (RUA)</em> and <em>agent recursive self-improvement (RSI)</em>.<br /><span class="hero__hobby">Outside research, I love watching films at the <strong>China Film Archive</strong> and playing PvE games, especially <em>The Binding of Isaac</em>; my favourite character is Tainted Apollyon.</span></span>
+          <span class="zh">北京理工大学机电学院本科生（特种能源技术与工程，专业排名 1/21），2027 年起于计算机学院攻读大数据技术与工程硕士。对 <em>Robot-Use Agent（RUA）</em>和 <em>Agent RSI（递归自我改进）</em>感兴趣。<br /><span class="hero__hobby">科研之外，我喜欢去<strong>中国电影资料馆</strong>看电影，也喜欢玩 PvE 游戏，最爱<em>《以撒的结合》</em>，最喜欢的角色是里亚玻伦。</span></span>
+        </p>
+
+        <div class="hero__links">
+          <a href="mailto:amberelliot233@163.com">Email</a>
+          <a href="https://arxiv.org/abs/2602.02676" target="_blank" rel="noopener">arXiv</a>
+          <a href="https://github.com/amberelliot" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+
+      <figure class="hero__photo reveal">
+        <div class="frame">
+          <img src="images/portrait.jpg" alt="Portrait of Kunpeng Gao" />
+        </div>
+      </figure>
+    </section>
+
+    <!-- ============ NEWS ============ -->
+    <section class="news reveal">
+      <h2 class="section-label"><span class="en">News</span><span class="zh">近况</span></h2>
+      <ul class="news__list">
+        <li><time>2026</time><span class="en">AdaptMMBench accepted to <strong>EMNLP 2026 Findings</strong>.</span><span class="zh">AdaptMMBench 被 <strong>EMNLP 2026 Findings</strong> 接收。</span></li>
+        <li><time>2026</time><span class="en">Received the <strong>National Scholarship</strong> (2025–2026).</span><span class="zh">获<strong>国家奖学金</strong>（2025–2026）。</span></li>
+        <li><time>2026</time><span class="en">Admitted to the M.S. program, School of Computer Science, BIT.</span><span class="zh">推免拟录取至北京理工大学计算机学院。</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ RESEARCH ============ -->
+    <section id="research" class="block">
+      <h2 class="section-title reveal"><span class="num">I.</span><span class="en">Research</span><span class="zh">科研</span></h2>
+      <p class="section-intro reveal">
+        <span class="en">Interests: Robot-Use Agents (RUA) and agent recursive self-improvement (RSI).</span>
+        <span class="zh">研究兴趣：Robot-Use Agent（RUA）、Agent RSI（递归自我改进）。</span>
+      </p>
+
+      <article class="project reveal">
+        <div class="project__media project__media--fig" data-zoom>
+          <img src="images/vla-overview.jpg" alt="Overview of one-shot human video-guided adaptation for VLA" />
+        </div>
+        <div class="project__body">
+          <h3>
+            <span class="en">One-shot Human Video-Guided Adaptation for Vision-Language-Action Models</span>
+            <span class="zh">人类演示视频引导的 VLA 跨任务适应</span>
+          </h3>
+          <p class="mono project__meta"><span class="en">MCIS Lab · Dataset construction / Real-robot experiments</span><span class="zh">媒体计算与智能系统实验室 · 数据集构建 / 真机实验</span></p>
+          <p>
+            <span class="en">Building on a pretrained <em>π0.5</em> policy, a single human demonstration video guides the robot to complete <em>unseen</em> tasks, with no target-task robot demos or fine-tuning. I co-built a <strong>RoboTwin</strong> cross-task benchmark (13 source → 26 unseen tasks, three levels of generalization), collected real-robot demos on the ARX arm platform, and ran real-world tests and failure analysis.</span>
+            <span class="zh">基于预训练 <em>π0.5</em> 策略，仅凭一段人类演示视频引导机器人完成<em>未见</em>任务，无需目标任务机器人示范与微调。参与基于 <strong>RoboTwin</strong> 的跨任务 benchmark 构建（13 个源任务、26 个未见任务，三个泛化层次），在方舟无限机械臂平台采集真机演示数据，并开展真机测试与失败案例分析。</span>
+          </p>
+          <p class="stats">
+            <span><b>28.4% → 42.6%</b> <span class="en">avg. success on 39 tasks</span><span class="zh">39 项任务平均成功率</span></span>
+            <span><b>2.5% → 29.0%</b> <span class="en">object &amp; interaction shifts</span><span class="zh">物体与交互变化组</span></span>
+          </p>
+          <p class="pub__links"><a href="https://arxiv.org/abs/2610.19746" target="_blank" rel="noopener">[arXiv]</a></p>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__media project__media--fig" data-zoom>
+          <img src="images/adaptmmbench-overview.png" alt="Overview of AdaptMMBench" />
+        </div>
+        <div class="project__body">
+          <h3>
+            <span class="en">AdaptMMBench: Benchmarking Adaptive Multimodal Reasoning for Mode Selection and Reasoning Process</span>
+            <span class="zh">AdaptMMBench：自适应多模态推理评测基准</span>
+          </h3>
+          <p class="mono project__meta"><span class="en">MCIS Lab · Co-author · EMNLP 2026 Findings</span><span class="zh">媒体计算与智能系统实验室 · 论文共同作者 · EMNLP 2026 Findings</span></p>
+          <p>
+            <span class="en">Evaluates whether VLMs choose adaptively between tool-augmented visual reasoning and text reasoning; difficulty is split by each model's capability boundary and mode selection is scored with MCC. I designed multimodal evaluation tasks and helped build the dataset.</span>
+            <span class="zh">评估视觉语言模型在工具增强视觉推理与文本推理之间的自适应选择；依据模型能力边界划分难度，以 MCC 衡量模式选择合理性。本人参与多模态评测任务设计与数据集构建。</span>
+          </p>
+          <p class="pub__links"><a href="https://arxiv.org/abs/2602.02676" target="_blank" rel="noopener">[arXiv]</a></p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ PUBLICATIONS ============ -->
+    <section id="publications" class="block">
+      <h2 class="section-title reveal"><span class="num">II.</span><span class="en">Publications</span><span class="zh">论文</span></h2>
+      <ol class="pubs">
+        <li class="pub reveal">
+          <span class="pub__venue">arXiv 2026</span>
+          <div>
+            <h4>One-shot Human Video-Guided Adaptation for Vision-Language-Action Models</h4>
+            <p class="pub__authors">Qi Chen, Yuwei Wu, Quan Chen, <u>Kunpeng Gao</u>, Jin Chen, Che Sun, Zhi Gao, Yunde Jia</p>
+            <p class="pub__authors"><em>Preprint</em> · <a href="https://arxiv.org/abs/2610.19746" target="_blank" rel="noopener">arXiv:2610.19746</a></p>
+          </div>
+        </li>
+        <li class="pub reveal">
+          <span class="pub__venue">EMNLP 2026</span>
+          <div>
+            <h4>AdaptMMBench: Benchmarking Adaptive Multimodal Reasoning for Mode Selection and Reasoning Process</h4>
+            <p class="pub__authors">Xintong Zhang, Xiaowen Zhang, Jingrong Wu, Zhi Gao, Shilin Yan, Zhenxin Diao, <u>Kunpeng Gao</u>, Xuanyan Chen, Yuwei Wu, Yunde Jia, Qing Li</p>
+            <p class="pub__authors"><em>Findings of EMNLP 2026</em> · <a href="https://arxiv.org/abs/2602.02676" target="_blank" rel="noopener">arXiv:2602.02676</a></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section id="journey" class="block">
+      <h2 class="section-title reveal"><span class="num">III.</span><span class="en">Journey</span><span class="zh">履历</span></h2>
+      <div class="journey">
+        <div class="journey__col reveal">
+          <h3 class="col-head"><span class="en">Education</span><span class="zh">教育</span></h3>
+          <div class="entry">
+            <time>2027 — 2030</time>
+            <h4><span class="en">M.S., Big Data Technology &amp; Engineering</span><span class="zh">大数据技术与工程 · 硕士（拟录取）</span></h4>
+            <p><span class="en">School of Computer Science, BIT (incoming)</span><span class="zh">北京理工大学 计算机学院</span></p>
+          </div>
+          <div class="entry">
+            <time>2023 — 2027</time>
+            <h4><span class="en">B.Eng., Special Energy Technology &amp; Engineering</span><span class="zh">特种能源技术与工程 · 本科</span></h4>
+            <p><span class="en">School of Mechatronical Engineering, BIT · GPA 89.07 · Rank <strong>1/21</strong></span><span class="zh">北京理工大学 机电学院 · 平均学分绩 89.07 · 专业排名 <strong>1/21</strong></span></p>
+          </div>
+        </div>
+        <div class="journey__col reveal">
+          <h3 class="col-head"><span class="en">Honours</span><span class="zh">荣誉</span></h3>
+          <ul class="honours">
+            <li><time>2025–26</time><span class="en">National Scholarship</span><span class="zh">国家奖学金</span></li>
+            <li><time>2025–26</time><span class="en">Outstanding Student of BIT</span><span class="zh">北京理工大学优秀学生</span></li>
+            <li><time>2024–25</time><span class="en">Guoke Defense-Industry Scholarship</span><span class="zh">国科军工奖学金</span></li>
+            <li><time>2024–25</time><span class="en">Outstanding Student of BIT</span><span class="zh">北京理工大学优秀学生</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LIFE ============ -->
+    <section id="life" class="block">
+      <h2 class="section-title reveal"><span class="num">IV.</span><span class="en">Life</span><span class="zh">生活</span></h2>
+      <div class="gallery" id="gallery"><!-- filled by main.js --></div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="contact reveal">
+      <h2 class="section-title"><span class="num">V.</span><span class="en">Contact</span><span class="zh">联系</span></h2>
+      <div class="contact__grid">
+        <p class="contact__lines">
+          <a href="mailto:amberelliot233@163.com">amberelliot233@163.com</a>
+        </p>
+        <p class="muted">
+          <span class="en">Open to research internships: available within a week, 4–5 days on-site per week, at least 6 months.</span>
+          <span class="zh">寻求科研实习：一周内到岗，每周线下 4–5 天，可长期实习至少 6 个月。</span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Kunpeng Gao · 高昆鹏</span>
+    <span class="mono">Beijing</span>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" aria-label="Close">×</button>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
